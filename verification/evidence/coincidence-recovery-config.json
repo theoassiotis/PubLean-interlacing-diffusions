@@ -1,0 +1,20 @@
+{
+  "challenge_module": "TwoLevel.Coincidence.Challenge",
+  "solution_module": "TwoLevel.Coincidence.Solution",
+  "theorem_names": [
+    "InterlacingDiffusions.Comparator.TwoLevel.finiteMixedEqualCoincidenceSDER"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "con-ron": [
+      "con-ron",
+      "--verified",
+      "--jobs=1",
+      "--progress=5000"
+    ]
+  }
+}

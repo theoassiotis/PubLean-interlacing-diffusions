@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Applications.Challenge",
+  "solution_module": "Applications.Solution",
+  "theorem_names": [
+    "InterlacingDiffusions.ComparatorApplications.appendix_entranceDensity_derivative",
+    "InterlacingDiffusions.ComparatorApplications.lemma62_of_source"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

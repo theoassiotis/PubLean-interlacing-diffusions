@@ -1,0 +1,15 @@
+{
+  "challenge_module": "TwoLevel.Challenge",
+  "solution_module": "TwoLevel.Solution",
+  "theorem_names": [
+    "InterlacingDiffusions.Comparator.TwoLevel.unequalKilledLaw",
+    "InterlacingDiffusions.Comparator.TwoLevel.unequalLowerProjection",
+    "InterlacingDiffusions.Comparator.TwoLevel.unequalWeightedIntertwining",
+    "InterlacingDiffusions.Comparator.TwoLevel.unequalStrictStartCoupling"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

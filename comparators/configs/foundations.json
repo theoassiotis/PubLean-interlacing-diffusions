@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Foundations.Challenge",
+  "solution_module": "Foundations.Solution",
+  "theorem_names": [
+    "InterlacingComparator.vandermondeFibre",
+    "InterlacingComparator.brownianFibreProbability",
+    "InterlacingComparator.upperEigenintegral",
+    "InterlacingComparator.normalizedDoob",
+    "InterlacingComparator.transportEntrance"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "lean4lean": [
+      "lean4lean",
+      "--import"
+    ],
+    "nanoda": [
+      "nanoda_bin"
+    ]
+  }
+}

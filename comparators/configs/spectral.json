@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Applications.Spectral.Challenge",
+  "solution_module": "Applications.Spectral.Solution",
+  "theorem_names": [
+    "InterlacingDiffusions.Stochastic.ScalarStartLaw.ComparatorApplications.actualLifetimeSpectralDeterminant_is_ground_state",
+    "InterlacingDiffusions.Stochastic.ScalarStartLaw.ComparatorApplications.actualFellerKMDoobKernel_spectral_ground_state",
+    "InterlacingDiffusions.Stochastic.ScalarStartLaw.ComparatorApplications.actualTwoRegularSpectralConstructedCoupling",
+    "InterlacingDiffusions.Stochastic.ScalarStartLaw.ComparatorApplications.weightedEigenfunctionRecursion_twoRegular"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

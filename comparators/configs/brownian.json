@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Applications.Brownian.Challenge",
+  "solution_module": "Applications.Brownian.Solution",
+  "theorem_names": [
+    "InterlacingDiffusions.Stochastic.ScalarStartLaw.ComparatorApplications.proposition32",
+    "InterlacingDiffusions.Stochastic.ScalarStartLaw.ComparatorApplications.proposition33_of_supplied_brownian_markov_pair",
+    "InterlacingDiffusions.Stochastic.ScalarStartLaw.ComparatorApplications.proposition35",
+    "InterlacingDiffusions.Stochastic.ScalarStartLaw.ComparatorApplications.proposition36_positiveFirst",
+    "InterlacingDiffusions.Stochastic.ScalarStartLaw.ComparatorApplications.proposition36_wallStart",
+    "InterlacingDiffusions.Stochastic.ScalarStartLaw.ComparatorApplications.halfLineBrownianPairWallLink_initialPair"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

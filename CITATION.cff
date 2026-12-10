@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the mathematical paper when using this formalisation."
+type: software
+license: Apache-2.0
+title: "Interlacing Diffusions: Lean formalisation"
+authors:
+  - family-names: Assiotis
+    given-names: Theodoros
+  - family-names: O’Connell
+    given-names: Neil
+  - family-names: Warren
+    given-names: Jon
+preferred-citation:
+  type: article
+  title: "Interlacing Diffusions"
+  authors:
+    - family-names: Assiotis
+      given-names: Theodoros
+    - family-names: O’Connell
+      given-names: Neil
+    - family-names: Warren
+      given-names: Jon
+  year: 2019
+  url: "https://arxiv.org/abs/1607.07182v3"

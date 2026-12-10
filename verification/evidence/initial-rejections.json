@@ -1,0 +1,10 @@
+{
+  "unequal": {
+    "exit": 1,
+    "message": "error: Challenge and solution theorem statement do not match: 'InterlacingDiffusions.Comparator.TwoLevel.unequalStrictStartCoupling'"
+  },
+  "equal": {
+    "exit": 1,
+    "message": "error: Challenge and solution theorem statement do not match: 'InterlacingDiffusions.Comparator.TwoLevel.equalStrictStartCoupling'"
+  }
+}

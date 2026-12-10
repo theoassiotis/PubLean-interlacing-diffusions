@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Applications.Challenge",
+  "solution_module": "Applications.Solution",
+  "theorem_names": [
+    "InterlacingDiffusions.Stochastic.ScalarStartLaw.BrownianGTCoalescence.ComparatorApplications.proposition34"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

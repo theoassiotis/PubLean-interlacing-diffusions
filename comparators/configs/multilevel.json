@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Applications.Challenge",
+  "solution_module": "Applications.Solution",
+  "theorem_names": [
+    "InterlacingDiffusions.Stochastic.ScalarStartLaw.ComparatorApplications.proposition31_of_source",
+    "InterlacingDiffusions.Stochastic.ScalarStartLaw.ComparatorApplications.proposition31_single_row_nonregular",
+    "InterlacingDiffusions.Stochastic.ScalarStartLaw.ComparatorApplications.proposition31_single_row_oneRegular",
+    "InterlacingDiffusions.Stochastic.ScalarStartLaw.ComparatorApplications.proposition31_single_row_twoRegular"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "TwoLevel.Regular.Challenge",
+  "solution_module": "TwoLevel.Regular.Solution",
+  "theorem_names": [
+    "InterlacingDiffusions.Comparator.TwoLevel.twoRegularUnequalConstructedCoupling",
+    "InterlacingDiffusions.Comparator.TwoLevel.oneWallUnequalConstructedCoupling",
+    "InterlacingDiffusions.Comparator.TwoLevel.finiteMixedEqualStrictStartCoupling",
+    "InterlacingDiffusions.Comparator.TwoLevel.greaterYTwoRegularStrictStartCoupling"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

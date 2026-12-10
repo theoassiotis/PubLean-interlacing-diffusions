@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Scalar.Challenge",
+  "solution_module": "Scalar.Solution",
+  "theorem_names": [
+    "InterlacingDiffusions.Comparator.Scalar.nonregularDualCDF",
+    "InterlacingDiffusions.Comparator.Scalar.oneRegularDualCDF",
+    "InterlacingDiffusions.Comparator.Scalar.mixedRegularDualCDF",
+    "InterlacingDiffusions.Comparator.Scalar.twoRegularBlockPositive"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

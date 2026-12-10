@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Reflected.Challenge",
+  "solution_module": "Reflected.Solution",
+  "theorem_names": [
+    "InterlacingDiffusions.Stochastic.ComparatorReflected.predeathExistence",
+    "InterlacingDiffusions.Stochastic.ComparatorReflected.predeathUniqueness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
