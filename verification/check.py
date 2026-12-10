@@ -33,6 +33,8 @@ def validate():
     assert payload() == set(expected)|{'verification/files.sha256'}, 'File inventory differs'
     assert not (ROOT/'.github').exists()
     for p in ROOT.rglob('*'):
+        if any(part in {'.lake', '.git', '__pycache__'} for part in p.relative_to(ROOT).parts):
+            continue
         assert not p.is_symlink(), p
     contracts = load('verification/lean-sources.json')
     for path, rec in contracts.items():

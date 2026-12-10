@@ -1,0 +1,17 @@
+Original cache-layout check, exit 1
+Traceback (most recent call last):
+  File "<checkout-path>", line 140, in <module>
+    validate()
+  File "<checkout-path>", line 36, in validate
+    assert not p.is_symlink(), p
+           ^^^^^^^^^^^^^^^^^^
+AssertionError: <checkout-path>
+
+Repaired cache-layout check, exit 0
+PASS: 3567 file hashes; 3456 mathematical Lean token contracts; 48 exact statement signatures; 48 isolated challenge holes.
+PASS: 3456 local modules; static import closure; three bundled companion libraries; exact public dependency pins; documentation links and content checks.
+
+Policy regression checks
+PASS: generated cache symlink accepted.
+PASS: source-file-link rejected.
+PASS: source-directory-link rejected.

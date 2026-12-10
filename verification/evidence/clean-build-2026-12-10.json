@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-10",
+  "source_commit": "8aec707ac49f2df0aefefe333020d8b0667dc852",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "compiler_revision": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "platform": "Linux x86_64, rootless Debian container in a Cloud workspace",
+  "container_image": "sha256:d9c3aaaee17731640e80b9741aab581b5e88776a623e934d2d321ba42430b907",
+  "cpu_affinity": "0,1",
+  "network": "disabled",
+  "command": [
+    "lake",
+    "--no-cache",
+    "--no-ansi",
+    "--fail-fast",
+    "build"
+  ],
+  "exit": 0,
+  "elapsed_seconds": 5487.85,
+  "source_inventory_check_exit": 0,
+  "cache_layout_check_original_exit": 1,
+  "cache_layout_check_repaired_exit": 0,
+  "cache_check_log_hashes": {
+    "original_raw_sha256": "739002e91a3159d572c89bfecc7ae1bcc4060b70b9b2d3c180c2ce76e0e75dfb",
+    "repaired_raw_sha256": "a3ee1e9f7b08f41134618fd55c9f2440763f9e48017117c8fee11e7a429928d6",
+    "public_combined_sha256": "bc218c1b41d48b671c4db0475c8461e68320a1ad28101dd3184077084b5c3a00",
+    "redactions": "Absolute checkout paths in the original diagnostic only"
+  },
+  "owned_build_directories_empty_at_start": true,
+  "external_companion_checkouts_or_artifacts_available_to_build": false,
+  "public_dependency_cache_mounts": "read-only, exact commits, clean tracked sources",
+  "public_dependencies": [
+    {
+      "name": "mathlib",
+      "revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "read_only_standard_public_cache": true
+    },
+    {
+      "name": "plausible",
+      "revision": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+      "read_only_standard_public_cache": true
+    },
+    {
+      "name": "LeanSearchClient",
+      "revision": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+      "read_only_standard_public_cache": true
+    },
+    {
+      "name": "importGraph",
+      "revision": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+      "read_only_standard_public_cache": true
+    },
+    {
+      "name": "proofwidgets",
+      "revision": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+      "read_only_standard_public_cache": true
+    },
+    {
+      "name": "aesop",
+      "revision": "4a174c490d8707121c4a9290800489f105d85e07",
+      "read_only_standard_public_cache": true
+    },
+    {
+      "name": "Qq",
+      "revision": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+      "read_only_standard_public_cache": true
+    },
+    {
+      "name": "batteries",
+      "revision": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+      "read_only_standard_public_cache": true
+    },
+    {
+      "name": "Cli",
+      "revision": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+      "read_only_standard_public_cache": true
+    }
+  ],
+  "compiled_olean_counts": {
+    "project": 2596,
+    "laguerrePilot": 213,
+    "matrixBougerol": 64,
+    "cauchyMoments": 0
+  },
+  "completed_module_setup_files_retired": 2870,
+  "generated_c_archives": {
+    "files": 2870,
+    "original_bytes": 1156907900,
+    "gzip_bytes": 53103700
+  },
+  "generated_c_archives_scope": "Local build outputs, excluded from the source payload",
+  "log": {
+    "public_file": "clean-build-2026-12-10.log.gz",
+    "raw_sha256": "ab57dcc4d4080e402ea8557e297fee537074440a367131ee5555517b04bb8172",
+    "public_expanded_sha256": "ab57dcc4d4080e402ea8557e297fee537074440a367131ee5555517b04bb8172",
+    "public_compressed_sha256": "13bc07904ecf2a13ffeefabc460d154e0e8f12aabbc5616b71874c28195ad63a",
+    "redactions": "Absolute checkout and standard public cache paths only. Build outcomes and diagnostics are retained."
+  },
+  "scope": "Ordinary default mathematical target and its required bundled source dependencies. No new comparator, independent kernel/export replay, Lean4Lean or compiled axiom audit."
+}

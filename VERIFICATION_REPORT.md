@@ -42,8 +42,11 @@ All recorded original comparator input hashes were matched to their fixed
 source bytes during preparation. Those Lean sources have identical executable
 tokens in this package, and the comparator JSON configurations are byte-for-byte
 identical. This binds the historical evidence to the mathematical content.
-The new relative dependency paths, relocated comparator source directory and
-adapted entry points have source-level checks only.
+At the packaging stage, the relative dependency paths, relocated comparator
+source directory and adapted entry points had source-level checks only. The
+clean build below additionally exercises the default mathematical target and
+its dependency resolution. Comparator entry points retain their historical
+execution qualifications.
 
 ## Packaging checks on 10 December 2026
 
@@ -60,7 +63,54 @@ shell syntax and content screening. The [reproducible checker](verification/chec
 validates the final snapshot. Separate source review confirmed the same
 3,456 token identities and the bundled dependency import closure.
 
-A fresh clean build, new compiled type/axiom checks and new comparator or kernel
-replays of this packaged snapshot have not been performed. The historical
-results above establish the stated source scope and do not constitute a fresh
-clean build of the adapted package.
+## Clean source build on 10 December 2026
+
+The uploaded source commit `8aec707ac49f2df0aefefe333020d8b0667dc852` passed a fresh isolated
+checkout build in the Cloud workspace on Linux x86_64, using a rootless Debian
+container, Lean 4.35.0 and the exact locked public dependencies. All project
+and bundled companion build directories were absent at the start. The build
+had access to this release checkout, its toolchain and read-only standard
+public dependency caches at their recorded clean revisions. Companion source
+and build artifacts came from the release tree alone.
+
+The ordinary default mathematical target and its required source dependencies
+were compiled with
+
+```sh
+lake --no-cache --no-ansi --fail-fast build
+```
+
+The command exited 0 after 5487.85 seconds. It reported no
+unfinished-proof warnings in that target. The separate source inventory check
+passed all 3,456 mathematical token contracts, 48 exact challenge signatures
+and the local dependency, placeholder and documentation checks.
+
+Generated per-module setup JSON files were removed only after the corresponding
+module completion trace was recorded. Completed generated C translation units
+were archived in gzip form, with exact decompression checks, to bound disk use.
+Compiled Lean artifacts and trace outputs were retained. The local build
+archives preserve the C files for restoration if native-code targets are needed.
+These generated artifacts are excluded from the source payload. The compilation
+container used two CPUs, no network, and read-only
+mounts for the compiler and public caches. No development companion checkout
+or private compiled artifact was available inside it.
+
+[Build result and exact inputs](verification/evidence/clean-build-2026-12-10.json) ·
+[Build log](verification/evidence/clean-build-2026-12-10.log.gz) ·
+[Source checks](verification/evidence/clean-build-source-checks-2026-12-10.txt)
+
+This run establishes compilation of the default mathematical target from the
+uploaded source. The historical comparator and axiom outcomes above retain
+their original scope. New comparator checks, independent kernel/export replays,
+Lean4Lean and compiled axiom audits were not run in this clean-build check.
+Optional companion modules and comparator targets outside the default build
+have their historical verification qualifications. The final verification commit adds documentation, evidence and a source-checker
+cache-scope repair without changing mathematical code, build configuration or
+dependency pins.
+
+The original checker rejected a permitted symlink inside `.lake/packages`.
+Its symlink policy now excludes `.lake`, `.git` and `__pycache__`, consistently
+with its existing payload inventory. Public source-file and directory symlinks
+remain rejected. The repaired checker passed against the same checkout and
+cached dependency layout; the final source inventory was checked separately.
+[Cache-layout diagnostic and repair check](verification/evidence/cache-layout-check-2026-12-10.txt)
