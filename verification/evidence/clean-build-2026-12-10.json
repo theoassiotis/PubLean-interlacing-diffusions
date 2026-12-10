@@ -95,5 +95,41 @@
     "public_compressed_sha256": "13bc07904ecf2a13ffeefabc460d154e0e8f12aabbc5616b71874c28195ad63a",
     "redactions": "Absolute checkout and standard public cache paths only. Build outcomes and diagnostics are retained."
   },
-  "scope": "Ordinary default mathematical target and its required bundled source dependencies. No new comparator, independent kernel/export replay, Lean4Lean or compiled axiom audit."
+  "scope": "Ordinary default mathematical target and its required bundled source dependencies. No new comparator, independent kernel/export replay, Lean4Lean or compiled axiom audit.",
+  "additional_production_module_checks": [
+    {
+      "file": "InterlacingDiffusions/Analysis/WeightedEigenfunctionRecursionWeights.lean",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-o",
+        ".lake/build/lib/lean/InterlacingDiffusions/Analysis/WeightedEigenfunctionRecursionWeights.olean",
+        "InterlacingDiffusions/Analysis/WeightedEigenfunctionRecursionWeights.lean"
+      ],
+      "exit": 0,
+      "elapsed_seconds": 10.0
+    },
+    {
+      "file": "InterlacingDiffusions/Stochastic/ScalarStartLaw/OneWallMixedComparison.lean",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "-o",
+        ".lake/build/lib/lean/InterlacingDiffusions/Stochastic/ScalarStartLaw/OneWallMixedComparison.olean",
+        "InterlacingDiffusions/Stochastic/ScalarStartLaw/OneWallMixedComparison.lean"
+      ],
+      "exit": 0,
+      "elapsed_seconds": 7.73
+    }
+  ],
+  "additional_module_log": {
+    "file": "additional-production-modules-2026-12-10.log.gz",
+    "raw_sha256": "2c6905db4e2cb72ac0ff1a9c966629b2da4976a198b63dcd22afeaa455f8d450",
+    "public_compressed_sha256": "397cc17101a4aed3cf1bd88e490e87eb33fc59660271b08643c6465a128665d5"
+  },
+  "all_paper_production_modules_freshly_compiled": 2598
 }

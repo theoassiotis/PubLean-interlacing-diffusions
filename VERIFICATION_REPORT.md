@@ -114,3 +114,19 @@ with its existing payload inventory. Public source-file and directory symlinks
 remain rejected. The repaired checker passed against the same checkout and
 cached dependency layout; the final source inventory was checked separately.
 [Cache-layout diagnostic and repair check](verification/evidence/cache-layout-check-2026-12-10.txt)
+
+
+### Production modules outside the root aggregator
+
+Two additional production modules were compiled against the same freshly built
+library, with the existing `autoImplicit = false` setting.
+
+- `InterlacingDiffusions/Analysis/WeightedEigenfunctionRecursionWeights.lean` exited 0.
+- `InterlacingDiffusions/Stochastic/ScalarStartLaw/OneWallMixedComparison.lean` exited 0.
+
+The exact `lake env lean -DautoImplicit=false -o …` commands and timings are
+recorded in the build result. These checks complete fresh compilation coverage
+for all 2,598 paper production modules, including the root module. They do not
+extend the scope of the optional companion, comparator or independent-checker
+results. No mathematical source or build configuration was changed.
+[Additional production-module log](verification/evidence/additional-production-modules-2026-12-10.log.gz)
